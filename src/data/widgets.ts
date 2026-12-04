@@ -1,3 +1,5 @@
+import { assetUrl } from '../utils/assetUrl'
+
 export interface ThemeSwatch {
   id: 'blue' | 'purple' | 'green' | 'dark'
   name: string
@@ -79,7 +81,7 @@ export const nowPlayingData: NowPlayingData = {
   title: 'NOW PLAYING',
   playlistTitle: 'lo-fi coding ✩ rudra ✩',
   playlistUrl: 'https://open.spotify.com',
-  coverArt: '/assets/album-cover.svg',
+  coverArt: assetUrl('assets/album-cover.svg'),
   spotifyUrl: 'https://open.spotify.com/artist/73A3bLnfnz5zqQvNuW5NZp',
   tracks: [
     { id: '1', title: 'Glue', artist: 'BICEP', duration: '4:29' },

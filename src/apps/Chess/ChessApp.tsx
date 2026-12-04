@@ -3,6 +3,7 @@ import { Chess, type Square } from 'chess.js'
 import { RotateCcw, Undo2 } from 'lucide-react'
 import { chessConfig } from '../../data/chess'
 import { useOS } from '../../context/OSContext'
+import { assetUrl } from '../../utils/assetUrl'
 
 // Piece values for Minimax evaluation
 const PIECE_VALUES: Record<string, number> = {
@@ -229,7 +230,7 @@ export const ChessApp: React.FC = () => {
 
   // SVG chess piece lookup (Cburnett standard tournament vectors)
   const getPieceSvg = (type: string, color: string) => {
-    return `/assets/chess/${color}${type.toUpperCase()}.svg`
+    return assetUrl(`assets/chess/${color}${type.toUpperCase()}.svg`)
   }
 
   const files = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h']

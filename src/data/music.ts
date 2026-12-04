@@ -1,3 +1,5 @@
+import { assetUrl } from '../utils/assetUrl'
+
 export interface SongItem {
   id: string
   title: string
@@ -20,7 +22,7 @@ export const musicData: {
       artist: "Komorebi Soundscapes",
       album: "Analog Reverie Vol. 1",
       duration: "3:42",
-      cover: "/assets/music/cover1.svg",
+      cover: assetUrl("assets/music/cover1.svg"),
       bpm: 78
     },
     {
@@ -29,7 +31,7 @@ export const musicData: {
       artist: "Vector Memory",
       album: "Cybernetic Drift",
       duration: "4:15",
-      cover: "/assets/music/cover2.svg",
+      cover: assetUrl("assets/music/cover2.svg"),
       bpm: 110
     },
     {
@@ -38,7 +40,7 @@ export const musicData: {
       artist: "Solitude Protocol",
       album: "Natural Resonance",
       duration: "5:08",
-      cover: "/assets/music/cover3.svg",
+      cover: assetUrl("assets/music/cover3.svg"),
       bpm: 64
     }
   ]

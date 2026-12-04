@@ -1,3 +1,5 @@
+import { assetUrl } from '../utils/assetUrl'
+
 export interface AboutData {
   avatar: string
   name: string
@@ -12,7 +14,7 @@ export interface AboutData {
 }
 
 export const aboutData: AboutData = {
-  avatar: "/assets/avatar.jpg",
+  avatar: assetUrl("assets/avatar.jpg"),
   name: "Rudra Narayana Behera",
   roleAndYear: "Software Engineer (Fresher) | Java Full Stack Developer",
   bioParagraphs: [

@@ -1,3 +1,5 @@
+import { assetUrl } from '../utils/assetUrl'
+
 export interface DesktopGridItem {
   id: string
   label: string
@@ -24,7 +26,7 @@ export interface HonorBadge {
 }
 
 export const heroData = {
-  photo: "/assets/avatar.jpg",
+  photo: assetUrl("assets/avatar.jpg"),
   label: "JAVA FULL STACK DEVELOPER",
   bio: "Computer Science graduate with hands-on experience building full-stack web applications using Java, Spring Boot, React, and Node.js. Completed two internships and independently delivered three end-to-end projects.",
   linkText: "MORE ABOUT ME →",
@@ -35,56 +37,56 @@ export const desktopGridIcons: DesktopGridItem[] = [
   {
     id: "projects",
     label: "Projects & Portfolio",
-    icon: "/assets/desktop/folder.svg",
+    icon: assetUrl("assets/desktop/folder.svg"),
     appId: "projects",
     tag: "Work"
   },
   {
     id: "sticky",
     label: "Sticky Notes & Wall",
-    icon: "/assets/desktop/sticky.svg",
+    icon: assetUrl("assets/desktop/sticky.svg"),
     appId: "sticky",
     tag: "Interactive"
   },
   {
     id: "books",
     label: "Reading & Bookmarks",
-    icon: "/assets/desktop/books.svg",
+    icon: assetUrl("assets/desktop/books.svg"),
     appId: "books",
     tag: "Archive"
   },
   {
     id: "badge",
     label: "Resume & Credentials",
-    icon: "/assets/desktop/badge.svg",
+    icon: assetUrl("assets/desktop/badge.svg"),
     appId: "resume",
     tag: "CV"
   },
   {
     id: "journal",
     label: "Notes & Engineering",
-    icon: "/assets/desktop/journal.svg",
+    icon: assetUrl("assets/desktop/journal.svg"),
     appId: "journal",
     tag: "Terminal"
   },
   {
     id: "chess",
     label: "Problem Solving & Chess",
-    icon: "/assets/desktop/chess.svg",
+    icon: assetUrl("assets/desktop/chess.svg"),
     appId: "chess",
     tag: "About"
   },
   {
     id: "synth",
     label: "Music & Synthesis",
-    icon: "/assets/desktop/synth.svg",
+    icon: assetUrl("assets/desktop/synth.svg"),
     appId: "synth",
     tag: "Audio"
   },
   {
     id: "camera",
     label: "Visuals & Experiments",
-    icon: "/assets/desktop/camera.svg",
+    icon: assetUrl("assets/desktop/camera.svg"),
     appId: "camera",
     tag: "Gallery"
   }

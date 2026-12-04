@@ -1,3 +1,5 @@
+import { assetUrl } from '../utils/assetUrl'
+
 export interface ProjectItem {
   id: string
   title: string
@@ -21,7 +23,7 @@ export const projectsData: ProjectItem[] = [
     subtitle: "Enterprise Academic & Administrative Management System",
     category: "Fullstack",
     year: "2024",
-    image: "/assets/projects/project1.svg",
+    image: assetUrl("assets/projects/project1.svg"),
     description:
       "Architected a University Management System backend using Java and PostgreSQL, integrated with an interactive React front-end for comprehensive student, course, and faculty management.",
     highlights: [
@@ -44,7 +46,7 @@ export const projectsData: ProjectItem[] = [
     subtitle: "Enterprise-grade Modular Layered Full-Stack Platform",
     category: "Fullstack",
     year: "2024",
-    image: "/assets/projects/project2.svg",
+    image: assetUrl("assets/projects/project2.svg"),
     description:
       "Designed and built a full-stack LMS end-to-end as a solo project, applying backend architecture principles using NestJS's modular, layered structure that mirrors enterprise Java/Spring design patterns.",
     highlights: [
@@ -67,7 +69,7 @@ export const projectsData: ProjectItem[] = [
     subtitle: "Full-Stack Recruitment & Application Tracking Platform",
     category: "Fullstack",
     year: "2023",
-    image: "/assets/projects/project3.svg",
+    image: assetUrl("assets/projects/project3.svg"),
     description:
       "Built a full-stack job portal connecting job seekers and employers, featuring role-based authentication, interactive job search, application tracking, and an end-to-end hiring workflow.",
     highlights: [
@@ -90,7 +92,7 @@ export const projectsData: ProjectItem[] = [
     subtitle: "Scalable Java microservices with Hibernate & PostgreSQL",
     category: "Systems",
     year: "2024",
-    image: "/assets/projects/project4.svg",
+    image: assetUrl("assets/projects/project4.svg"),
     description:
       "A high-availability backend service built with Spring Boot, Hibernate ORM, and PostgreSQL. Demonstrates clean OOP design patterns, connection pooling, and RESTful API endpoints.",
     highlights: [
@@ -112,7 +114,7 @@ export const projectsData: ProjectItem[] = [
     subtitle: "Desktop Web Operating System with Interactive Apps",
     category: "Frontend",
     year: "2024",
-    image: "/assets/projects/project5.svg",
+    image: assetUrl("assets/projects/project5.svg"),
     description:
       "A responsive, desktop-class web operating system portfolio built with modern React, TypeScript, and Tailwind CSS. Features window management, terminal emulator, audio synth, and custom themes.",
     highlights: [

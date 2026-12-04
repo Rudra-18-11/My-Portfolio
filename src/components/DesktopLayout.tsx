@@ -12,6 +12,7 @@ import { NowPlayingWidget } from './NowPlayingWidget'
 import { LanguagesWidget } from './LanguagesWidget'
 import { profileData } from '../data/profile'
 import { useOS } from '../context/OSContext'
+import { assetUrl } from '../utils/assetUrl'
 
 // Reusable Window component
 import { Window } from './Window'
@@ -184,7 +185,7 @@ export const DesktopLayout: React.FC = () => {
               className="w-12 h-14 hover:scale-110 active:scale-95 transition-transform duration-200 cursor-pointer focus:outline-none drop-shadow-lg"
             >
               <img
-                src="/assets/desktop/macintosh.svg"
+                src={assetUrl('assets/desktop/macintosh.svg')}
                 alt="Retro Macintosh"
                 width={48}
                 height={56}

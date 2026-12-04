@@ -1,3 +1,5 @@
+import { assetUrl } from '../utils/assetUrl'
+
 export interface SocialLink {
   label: string
   url: string
@@ -54,7 +56,7 @@ export const profileData: ProfileData = {
     "Completed two internships at RINEX Education and ACMEGRADE, and independently delivered three end-to-end projects covering backend architecture, RESTful API design, and relational database modeling.",
     "Seeking a Software Engineer role to apply strong programming fundamentals and problem-solving skills to build scalable, production-quality software."
   ],
-  avatar: "/assets/avatar.jpg",
+  avatar: assetUrl("assets/avatar.jpg"),
   email: "rbbehera0487@gmail.com",
   phone: "+91-9938358160",
   socials: [

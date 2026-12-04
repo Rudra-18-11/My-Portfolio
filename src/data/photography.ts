@@ -1,3 +1,5 @@
+import { assetUrl } from '../utils/assetUrl'
+
 export interface PhotoItem {
   id: string
   title: string
@@ -26,7 +28,7 @@ export const photographyData: PhotoItem[] = [
     lens: "Summilux-M 35mm f/1.4",
     settings: "1/125s • f/1.4 • ISO 800",
     aspectRatio: "aspect-3/2",
-    image: "/assets/photos/tokyo.svg",
+    image: assetUrl("assets/photos/tokyo.svg"),
     gradient: "linear-gradient(135deg, #18181b 0%, #2e1065 50%, #4338ca 100%)",
     story: "Rain-slicked alleyway mirroring vertical Japanese typography and passing umbrellas."
   },
@@ -41,7 +43,7 @@ export const photographyData: PhotoItem[] = [
     lens: "FE 85mm f/1.4 GM",
     settings: "1/1000s • f/2.8 • ISO 100",
     aspectRatio: "aspect-4/3",
-    image: "/assets/photos/sf.svg",
+    image: assetUrl("assets/photos/sf.svg"),
     gradient: "linear-gradient(135deg, #0284c7 0%, #38bdf8 50%, #bae6fd 100%)",
     story: "Low marine layer rolling silently over the headlands at dawn."
   },
@@ -56,7 +58,7 @@ export const photographyData: PhotoItem[] = [
     lens: "XF 23mm f/1.4 R LM",
     settings: "1/250s • f/2.0 • ISO 320",
     aspectRatio: "aspect-3/2",
-    image: "/assets/photos/kyoto.svg",
+    image: assetUrl("assets/photos/kyoto.svg"),
     gradient: "linear-gradient(135deg, #064e3b 0%, #059669 50%, #34d399 100%)",
     story: "Vertical stalks filtering morning emerald light into geometric bamboo columns."
   },
@@ -71,7 +73,7 @@ export const photographyData: PhotoItem[] = [
     lens: "Summilux 28mm f/1.7 ASPH",
     settings: "1/500s • f/5.6 • ISO 160",
     aspectRatio: "aspect-1/1",
-    image: "/assets/photos/berlin.svg",
+    image: assetUrl("assets/photos/berlin.svg"),
     gradient: "linear-gradient(135deg, #334155 0%, #64748b 50%, #94a3b8 100%)",
     story: "Monolithic concrete cantilever against an overcast European sky."
   },
@@ -86,7 +88,7 @@ export const photographyData: PhotoItem[] = [
     lens: "XCD 45mm f/4 P",
     settings: "1/60s • f/8.0 • ISO 64",
     aspectRatio: "aspect-16/9",
-    image: "/assets/photos/iceland.svg",
+    image: assetUrl("assets/photos/iceland.svg"),
     gradient: "linear-gradient(135deg, #090d16 0%, #1e1b4b 50%, #312e81 100%)",
     story: "Black sand shores during the solstice twilight, endless golden hour."
   },
@@ -101,7 +103,7 @@ export const photographyData: PhotoItem[] = [
     lens: "Summicron-M 50mm f/2.0",
     settings: "1/400s • f/4.0 • ISO 200",
     aspectRatio: "aspect-4/3",
-    image: "/assets/photos/nyc.svg",
+    image: assetUrl("assets/photos/nyc.svg"),
     gradient: "linear-gradient(135deg, #78350f 0%, #b45309 50%, #f59e0b 100%)",
     story: "Late afternoon autumn sun raking across 19th-century fire escapes."
   }
