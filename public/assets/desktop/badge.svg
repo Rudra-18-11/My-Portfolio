@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <filter id="badgeShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="2" dy="8" stdDeviation="6" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <g filter="url(#badgeShadow)">
+    <!-- White Card Background -->
+    <rect x="26" y="16" width="68" height="88" rx="6" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+    <!-- Clip slot at top -->
+    <rect x="52" y="22" width="16" height="4" rx="2" fill="#94a3b8"/>
+    <!-- Photo Area -->
+    <rect x="36" y="32" width="48" height="44" rx="4" fill="#60a5fa"/>
+    <circle cx="60" cy="48" r="12" fill="#fed7aa"/>
+    <path d="M44 72 C46 62, 74 62, 76 72 Z" fill="#1e293b"/>
+    <!-- Barcode & Text Lines -->
+    <line x1="36" y1="84" x2="68" y2="84" stroke="#0f172a" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="36" y1="92" x2="84" y2="92" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>

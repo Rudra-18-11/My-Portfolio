@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="folderBack" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+    <linearGradient id="folderFront" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#93c5fd"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+    <filter id="fShadow" x="-10%" y="-10%" width="125%" height="125%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+  <!-- Back Tab -->
+  <path d="M15 32 C15 28 18 25 22 25 L46 25 C49 25 52 27 54 30 L58 35 L98 35 C102 35 105 28 105 32 L105 85 C105 89 102 92 98 92 L22 92 C18 92 15 89 15 85 Z" fill="url(#folderBack)" filter="url(#fShadow)"/>
+  <!-- Front Leaf -->
+  <path d="M12 44 C12 39 16 36 21 36 L99 36 C104 36 108 39 108 44 L104 88 C104 93 100 96 95 96 L25 96 C20 96 16 93 16 88 Z" fill="url(#folderFront)"/>
+  <!-- Subtle Embossed Folder Emblem -->
+  <circle cx="60" cy="65" r="12" fill="white" fill-opacity="0.25"/>
+  <circle cx="60" cy="65" r="6" fill="white" fill-opacity="0.5"/>
+</svg>

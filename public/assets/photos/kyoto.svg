@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <defs>
+    <linearGradient id="bambooSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ecfdf5"/>
+      <stop offset="100%" stop-color="#a7f3d0"/>
+    </linearGradient>
+    <linearGradient id="stalk" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#064e3b"/>
+      <stop offset="50%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#bambooSky)"/>
+  <!-- Bamboo stalks -->
+  <g fill="url(#stalk)">
+    <rect x="50" y="0" width="22" height="400" rx="3"/>
+    <rect x="130" y="0" width="28" height="400" rx="3"/>
+    <rect x="230" y="0" width="34" height="400" rx="4"/>
+    <rect x="330" y="0" width="24" height="400" rx="3"/>
+    <rect x="420" y="0" width="30" height="400" rx="4"/>
+    <rect x="520" y="0" width="26" height="400" rx="3"/>
+  </g>
+  <!-- Bamboo rings -->
+  <g stroke="#022c22" stroke-width="2">
+    <line x1="50" y1="120" x2="72" y2="120"/>
+    <line x1="130" y1="90" x2="158" y2="90"/>
+    <line x1="230" y1="160" x2="264" y2="160"/>
+    <line x1="330" y1="110" x2="354" y2="110"/>
+    <line x1="420" y1="140" x2="450" y2="140"/>
+    <line x1="520" y1="80" x2="546" y2="80"/>
+  </g>
+</svg>

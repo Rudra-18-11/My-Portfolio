@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <filter id="cShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="2" dy="8" stdDeviation="6" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#cShadow)">
+    <!-- Base Pedestal -->
+    <ellipse cx="60" cy="94" rx="28" ry="8" fill="#1e293b"/>
+    <ellipse cx="60" cy="88" rx="22" ry="6" fill="#334155"/>
+    <rect x="42" y="80" width="36" height="8" rx="2" fill="#0f172a"/>
+    
+    <!-- Knight Head & Mane -->
+    <path d="M44 80 C40 70, 36 60, 42 48 C46 38, 56 30, 68 24 C72 23, 76 25, 75 29 C74 34, 72 38, 76 40 C80 42, 85 45, 84 50 C83 55, 76 56, 72 58 C68 60, 65 65, 70 72 C74 78, 76 80, 76 80 Z" fill="#0f172a"/>
+    <!-- Mane details & eye notch -->
+    <circle cx="56" cy="40" r="2.5" fill="#e2e8f0"/>
+    <path d="M70 30 C64 36, 62 44, 60 52" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+    <path d="M74 44 C68 50, 66 58, 64 66" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>

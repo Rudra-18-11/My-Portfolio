@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320">
+  <defs>
+    <!-- Sky gradient -->
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb" />
+      <stop offset="45%" stop-color="#60a5fa" />
+      <stop offset="85%" stop-color="#93c5fd" />
+      <stop offset="100%" stop-color="#dbeafe" />
+    </linearGradient>
+    
+    <!-- Warm skin gradient -->
+    <linearGradient id="skin" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5d0b5" />
+      <stop offset="100%" stop-color="#d99b77" />
+    </linearGradient>
+
+    <!-- Dark jacket gradient -->
+    <linearGradient id="jacket" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+
+    <!-- Hair gradient with deep highlights -->
+    <linearGradient id="hairDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#18181b" />
+      <stop offset="100%" stop-color="#09090b" />
+    </linearGradient>
+    <linearGradient id="hairGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3f3f46" />
+      <stop offset="100%" stop-color="#18181b" />
+    </linearGradient>
+
+    <clipPath id="circleClip">
+      <circle cx="160" cy="160" r="160" />
+    </clipPath>
+
+    <filter id="softGlow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Masked within perfect circle -->
+  <g clip-path="url(#circleClip)">
+    <!-- Sky Background with delicate clouds -->
+    <rect width="320" height="320" fill="url(#skyGrad)" />
+    <ellipse cx="60" cy="80" rx="90" ry="40" fill="#ffffff" fill-opacity="0.35" filter="url(#softGlow)" />
+    <ellipse cx="270" cy="130" rx="110" ry="50" fill="#ffffff" fill-opacity="0.25" filter="url(#softGlow)" />
+    <ellipse cx="160" cy="40" rx="120" ry="30" fill="#ffffff" fill-opacity="0.2" filter="url(#softGlow)" />
+
+    <!-- Back hair mass -->
+    <path d="M70 140 C50 190, 60 270, 90 320 L230 320 C260 270, 270 190, 250 140 C240 90, 210 60, 160 60 C110 60, 80 90, 70 140 Z" fill="url(#hairDark)" />
+
+    <!-- Jacket & Shoulders (matching screenshot) -->
+    <path d="M40 320 C60 240, 100 220, 160 220 C220 220, 260 240, 280 320 Z" fill="url(#jacket)" />
+    <!-- Jacket collar / texture lines -->
+    <path d="M125 220 L150 265 L160 320" stroke="#334155" stroke-width="3" fill="none" />
+    <path d="M195 220 L170 265 L160 320" stroke="#334155" stroke-width="3" fill="none" />
+
+    <!-- Neck -->
+    <rect x="142" y="180" width="36" height="48" rx="10" fill="url(#skin)" />
+    <!-- Neck shadow -->
+    <path d="M142 195 C150 205, 170 205, 178 195 L178 210 C170 216, 150 216, 142 210 Z" fill="#b87a55" fill-opacity="0.35" />
+
+    <!-- Face Oval turned slightly to the right -->
+    <ellipse cx="163" cy="148" rx="42" ry="54" fill="url(#skin)" />
+
+    <!-- Left Curls cascading forward -->
+    <path d="M90 120 C75 160, 70 210, 88 260 C98 285, 120 295, 115 260 C110 225, 105 180, 120 150 Z" fill="url(#hairGlow)" />
+    <path d="M80 160 C65 200, 75 250, 92 280 C97 290, 106 280, 102 260 C92 210, 100 180, 110 160 Z" fill="url(#hairDark)" />
+
+    <!-- Right Curls cascading forward -->
+    <path d="M230 120 C248 165, 252 215, 232 265 C222 290, 202 295, 206 265 C212 230, 218 185, 202 150 Z" fill="url(#hairGlow)" />
+    <path d="M242 155 C256 195, 246 245, 228 275 C222 285, 214 275, 218 255 C228 205, 220 175, 210 155 Z" fill="url(#hairDark)" />
+
+    <!-- Top Hair & Fringe framing face -->
+    <path d="M110 115 C115 80, 140 65, 165 65 C195 65, 218 80, 222 115 C215 95, 195 85, 165 85 C135 85, 118 95, 110 115 Z" fill="url(#hairGlow)" />
+    <path d="M120 100 C135 85, 155 80, 185 85 C170 95, 155 102, 130 110 Z" fill="url(#hairDark)" />
+
+    <!-- Eyebrows -->
+    <path d="M136 126 C143 122, 152 123, 157 127" stroke="#27272a" stroke-width="2.5" stroke-linecap="round" fill="none" />
+    <path d="M172 127 C177 123, 186 122, 192 126" stroke="#27272a" stroke-width="2.5" stroke-linecap="round" fill="none" />
+
+    <!-- Eyes looking thoughtfully -->
+    <ellipse cx="147" cy="136" rx="6.5" ry="4.5" fill="#ffffff" />
+    <ellipse cx="180" cy="136" rx="6.5" ry="4.5" fill="#ffffff" />
+    <circle cx="147.5" cy="136" r="3.5" fill="#18181b" />
+    <circle cx="180.5" cy="136" r="3.5" fill="#18181b" />
+    <circle cx="149" cy="134.5" r="1.2" fill="#ffffff" />
+    <circle cx="182" cy="134.5" r="1.2" fill="#ffffff" />
+
+    <!-- Eyelids -->
+    <path d="M140 133 C145 130, 151 130, 154 133" stroke="#27272a" stroke-width="1.5" stroke-linecap="round" fill="none" />
+    <path d="M174 133 C177 130, 183 130, 187 133" stroke="#27272a" stroke-width="1.5" stroke-linecap="round" fill="none" />
+
+    <!-- Nose -->
+    <path d="M165 133 L164 153 C161 155, 167 155, 166 153" stroke="#b87a55" stroke-width="2" stroke-linecap="round" fill="none" />
+
+    <!-- Lips -->
+    <path d="M152 166 C158 163, 170 163, 176 166" stroke="#b91c1c" stroke-width="2.5" stroke-linecap="round" fill="none" />
+    <path d="M154 167 C160 172, 168 172, 174 167" stroke="#991b1b" stroke-width="2" stroke-linecap="round" fill="none" />
+
+    <!-- Subtle cheek warmth -->
+    <circle cx="140" cy="152" r="10" fill="#f43f5e" fill-opacity="0.12" filter="url(#softGlow)" />
+    <circle cx="186" cy="152" r="10" fill="#f43f5e" fill-opacity="0.12" filter="url(#softGlow)" />
+  </g>
+
+  <!-- Outer Ring with subtle specular reflection -->
+  <circle cx="160" cy="160" r="158" fill="none" stroke="#ffffff" stroke-width="3" stroke-opacity="0.6" />
+</svg>

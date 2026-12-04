@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <!-- Sky & Aurora gradient -->
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="40%" stop-color="#818cf8" />
+      <stop offset="70%" stop-color="#f472b6" />
+      <stop offset="100%" stop-color="#fb923c" />
+    </linearGradient>
+
+    <!-- Mountain Hills gradient -->
+    <linearGradient id="hill1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#15803d" />
+      <stop offset="100%" stop-color="#166534" />
+    </linearGradient>
+    <linearGradient id="hill2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#65a30d" />
+      <stop offset="100%" stop-color="#4d7c0f" />
+    </linearGradient>
+    <linearGradient id="hill3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#84cc16" />
+      <stop offset="100%" stop-color="#a3e635" />
+    </linearGradient>
+
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Sky Canvas -->
+  <rect width="200" height="200" fill="url(#skyGrad)" rx="12" />
+
+  <!-- Ethereal Sun / Light Orb -->
+  <circle cx="120" cy="80" r="45" fill="#fef08a" fill-opacity="0.65" filter="url(#softGlow)" />
+  <circle cx="120" cy="80" r="25" fill="#ffffff" fill-opacity="0.8" />
+
+  <!-- Distant mountain peaks -->
+  <path d="M0 130 Q50 90 100 120 T200 110 L200 200 L0 200 Z" fill="url(#hill1)" opacity="0.8" />
+
+  <!-- Midground lush hill -->
+  <path d="M0 145 Q70 125 140 150 T200 140 L200 200 L0 200 Z" fill="url(#hill2)" opacity="0.9" />
+
+  <!-- Foreground rolling hill -->
+  <path d="M0 165 Q80 150 160 175 T200 165 L200 200 L0 200 Z" fill="url(#hill3)" />
+
+  <!-- Subtle grain vignette border -->
+  <rect width="200" height="200" rx="12" fill="none" stroke="#ffffff" stroke-width="2" stroke-opacity="0.4" />
+</svg>

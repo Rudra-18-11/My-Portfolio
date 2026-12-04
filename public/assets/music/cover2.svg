@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <defs>
+    <linearGradient id="c2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#0369a1" />
+    </linearGradient>
+  </defs>
+  <rect width="300" height="300" rx="16" fill="url(#c2)" />
+  <path d="M50 200 L120 120 L180 170 L250 90" stroke="#38bdf8" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="250" cy="90" r="12" fill="#38bdf8" />
+  <text x="150" y="270" fill="#e0f2fe" font-family="sans-serif" font-weight="600" font-size="14" text-anchor="middle">SYNTHWAVE CODE FLOW</text>
+</svg>

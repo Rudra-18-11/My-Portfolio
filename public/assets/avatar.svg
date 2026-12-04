@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="50%" stop-color="#60a5fa" />
+      <stop offset="100%" stop-color="#93c5fd" />
+    </linearGradient>
+    <linearGradient id="skinGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fed7aa" />
+      <stop offset="100%" stop-color="#fcd34d" />
+    </linearGradient>
+    <linearGradient id="jacketGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+  <!-- Background circle with glow -->
+  <circle cx="120" cy="120" r="110" fill="url(#bgGrad)" />
+  <circle cx="120" cy="120" r="102" fill="#ffffff" fill-opacity="0.2" />
+
+  <!-- Jacket / Shoulders -->
+  <path d="M40 216 C55 170, 85 152, 120 152 C155 152, 185 170, 200 216 Z" fill="url(#jacketGrad)" filter="url(#shadow)" />
+  <!-- Shirt collar -->
+  <polygon points="120,180 102,152 138,152" fill="#e2e8f0" />
+  
+  <!-- Head & Neck -->
+  <rect x="108" y="132" width="24" height="24" rx="6" fill="#fcd34d" />
+  <circle cx="120" cy="108" r="42" fill="url(#skinGrad)" filter="url(#shadow)" />
+  
+  <!-- Hair -->
+  <path d="M78 106 C76 80, 92 60, 120 60 C148 60, 164 80, 162 106 C155 86, 145 74, 120 74 C95 74, 85 86, 78 106 Z" fill="#1e1b4b" />
+  <path d="M80 96 C85 75, 105 66, 128 66 C148 66, 158 75, 160 88 C145 76, 130 76, 115 82 C100 88, 90 92, 80 96 Z" fill="#312e81" />
+
+  <!-- Glasses -->
+  <rect x="94" y="96" width="22" height="16" rx="5" fill="none" stroke="#0f172a" stroke-width="3" />
+  <rect x="124" y="96" width="22" height="16" rx="5" fill="none" stroke="#0f172a" stroke-width="3" />
+  <line x1="116" y1="104" x2="124" y2="104" stroke="#0f172a" stroke-width="3" />
+  <!-- Glass lens reflection -->
+  <line x1="97" y1="99" x2="104" y2="109" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" opacity="0.8" />
+  <line x1="127" y1="99" x2="134" y2="109" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" opacity="0.8" />
+
+  <!-- Smile -->
+  <path d="M112 126 Q120 133 128 126" fill="none" stroke="#b45309" stroke-width="2.5" stroke-linecap="round" />
+  
+  <!-- Modern status badge -->
+  <circle cx="186" cy="186" r="14" fill="#22c55e" stroke="#ffffff" stroke-width="3" />
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <defs>
+    <linearGradient id="c1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#312e81" />
+      <stop offset="100%" stop-color="#4c1d95" />
+    </linearGradient>
+  </defs>
+  <rect width="300" height="300" rx="16" fill="url(#c1)" />
+  <circle cx="150" cy="150" r="85" fill="#1e1b4b" stroke="#818cf8" stroke-width="4" />
+  <circle cx="150" cy="150" r="30" fill="#f43f5e" />
+  <circle cx="150" cy="150" r="10" fill="#ffffff" />
+  <text x="150" y="270" fill="#e0e7ff" font-family="sans-serif" font-weight="600" font-size="14" text-anchor="middle">MIDNIGHT LO-FI STUDY</text>
+</svg>

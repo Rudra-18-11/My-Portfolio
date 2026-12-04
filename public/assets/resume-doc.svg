@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 150" width="120" height="150">
+  <defs>
+    <filter id="pdrop" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+  <rect x="10" y="5" width="100" height="140" rx="6" fill="#ffffff" stroke="#e2e8f0" stroke-width="2" filter="url(#pdrop)" />
+  <rect x="25" y="20" width="40" height="8" rx="2" fill="#ef4444" />
+  <line x1="25" y1="40" x2="95" y2="40" stroke="#94a3b8" stroke-width="3" stroke-linecap="round" />
+  <line x1="25" y1="52" x2="85" y2="52" stroke="#cbd5e1" stroke-width="2.5" stroke-linecap="round" />
+  <line x1="25" y1="64" x2="95" y2="64" stroke="#cbd5e1" stroke-width="2.5" stroke-linecap="round" />
+  <line x1="25" y1="76" x2="70" y2="76" stroke="#cbd5e1" stroke-width="2.5" stroke-linecap="round" />
+  <line x1="25" y1="95" x2="95" y2="95" stroke="#94a3b8" stroke-width="3" stroke-linecap="round" />
+  <line x1="25" y1="107" x2="80" y2="107" stroke="#cbd5e1" stroke-width="2.5" stroke-linecap="round" />
+  <line x1="25" y1="119" x2="90" y2="119" stroke="#cbd5e1" stroke-width="2.5" stroke-linecap="round" />
+  <rect x="75" y="5" width="35" height="35" fill="#f1f5f9" opacity="0.4" />
+  <polygon points="75,5 110,40 75,40" fill="#e2e8f0" />
+</svg>
